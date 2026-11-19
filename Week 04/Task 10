@@ -1,0 +1,38 @@
+even = 0
+odd = 0
+total = 0
+count = 0
+largest = 0
+
+while True:
+    num = int(input("Enter a number (0 to stop): "))
+
+    if num == 0:
+        break
+
+    if num < 0:
+        continue
+
+    if num % 2 == 0:
+        print("Even number")
+        even += 1
+    else:
+        print("Odd number")
+        odd += 1
+
+    if num > largest:
+        largest = num
+
+    total += num
+    count += 1
+
+print("Even numbers:", even)
+print("Odd numbers:", odd)
+
+if count == 0:
+    print("No positive numbers entered.")
+
+else:
+    print("Largest number:", largest)
+    print("Sum:", total)
+    print("Average:", total / count)

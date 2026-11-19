@@ -1,0 +1,23 @@
+username = "admin"
+password = "12345"
+
+attempts = 3
+
+while attempts > 0:
+    user = input("Enter username: ")
+    pwd = input("Enter password: ")
+
+    if user == "" or pwd == "":
+        print("Username or password cannot be empty!")
+
+    elif user == username and pwd == password:
+        print("Login successful!")
+        break
+
+    else:
+        attempts -= 1
+        print("Incorrect username or password!")
+        print("Attempts remaining:", attempts)
+
+if attempts == 0:
+    print("Account locked!")
